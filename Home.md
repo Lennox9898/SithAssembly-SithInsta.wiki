@@ -1,6 +1,7 @@
 Welcome to the SithAssembly-SithInsta wiki!
 
 Here we gonna take a look at all Corners of the SithAssembly Framework ,
+wich are used in SithInsta here .
 
 The Base SithASM Modules are designed for dynamic local or container use.
 
