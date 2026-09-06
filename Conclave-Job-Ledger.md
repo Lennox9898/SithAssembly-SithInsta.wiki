@@ -2,6 +2,8 @@
 
 `Conclave` coordinates registered local work through a persistent SQLite job ledger. It is not an autonomous agent framework and does not grant shell, network, or unrestricted database access to modules.
 
+See [[Agent Orchestration]] for the staged integration model and configurable operating rules.
+
 ## Job Lifecycle
 
 ```text

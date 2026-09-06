@@ -2,6 +2,8 @@
 
 All analysis models are optional, local adapters. They create evidence-bound review material rather than autonomous conclusions.
 
+See [[Model Portfolio]] for the longer evaluation funnel, training candidates, and acceptance metrics.
+
 ## Current Profiles
 
 | Module | Profile | Purpose |

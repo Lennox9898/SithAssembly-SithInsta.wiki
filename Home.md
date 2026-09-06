@@ -19,10 +19,15 @@ Platform collection, account connectors, external communication, and automatic m
 
 - [[General]]
 - [[Module Overview]]
+- [[Roadmap]]
+- [[Agent Orchestration]]
+- [[Model Portfolio]]
 - [[Local Setup]]
 - [[Casework and Evidence]]
 - [[Analysis Models]]
 - [[Conclave Job Ledger]]
+- [[Command Console]]
+- [[Security and Trust]]
 - [[Deployment]]
 
 ## Quick Start
